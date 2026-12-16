@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Network Debugger / Chính sách quyền riêng tư</title><style>body{font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;max-width:760px;margin:0 auto;padding:24px 18px 48px;line-height:1.6;color:#222;background:#fff}h1{font-size:1.6em}h2{font-size:1.2em;margin-top:1.8em}nav a{margin-right:14px}hr{margin:40px 0;border:none;border-top:1px solid #ddd}a{color:#1a5fb4}table{border-collapse:collapse}td,th{border:1px solid #ddd;padding:4px 8px}</style></head>
+<body><nav><a href="#en">English</a><a href="#vi">Tiếng Việt</a></nav>
+<section id="en" lang="en"><h1>Privacy Policy: Network Debugger</h1>
+<p>Effective date: December 16, 2026</p>
+<p>This policy explains what data the Android app Network Debugger ("Network Debugger") reads, where it is stored and who receives it. Network Debugger is developed by Game cũ mà hay ("we").</p>
+<p><a href="#chính-sách-quyền-riêng-tư">Tiếng Việt ở bên dưới</a></p>
+<h2>Summary</h2>
+<ul>
+<li>Network Debugger reads network traffic on your device only to show it to you. Captured data stays on your device. It is never sent to us or to anyone else unless you export and share it yourself.</li>
+<li>We run no servers, there are no user accounts, and Network Debugger contains no analytics or crash reporting tools.</li>
+<li>The free version shows ads from Google AdMob, and Google's ads software collects some device data, described below. Network Debugger Pro has no ads.</li>
+<li>Purchases are processed by Google Play.</li>
+</ul>
+<h2>1. Data Network Debugger reads on your device</h2>
+<p>When you start a capture, Network Debugger creates a local VPN on your device with Android's VpnService. Network traffic of the app you choose (or of all apps, if you choose that) passes through Network Debugger on the device, so that Network Debugger can show you for each connection: the app, domain names, IP addresses, ports, DNS queries, timing and data size. There is no VPN server. Your traffic goes directly to its destination and your IP address does not change.</p>
+<p>If you turn on HTTPS decryption, Network Debugger also reads the URLs, headers and bodies of requests and responses of the app you selected. These can contain cookies, login tokens and personal information that the app sends or receives. To decrypt traffic, Network Debugger creates a certificate authority (CA) on your device. Its private key is kept in the app's private storage, encrypted with a key from the Android Keystore, and never leaves your device. You install and remove the CA yourself in Android settings. On a rooted phone or an emulator you can also ask Network Debugger to add the CA to the system CAs until the next reboot: it does this only after you tap Install and confirm, and restarting the device removes it.</p>
+<p>Before the first capture, Network Debugger shows what it reads and starts only after you tap to agree. You can review or withdraw your consent at any time from the Settings tab › Privacy (Cài đặt › Quyền riêng tư).</p>
+<h2>2. Storage and retention</h2>
+<p>Captured data is stored only in Network Debugger's private storage on your device:</p>
+<ul>
+<li>The free version keeps the 3 most recent capture sessions from the last 24 hours.</li>
+<li>Network Debugger Pro keeps all sessions, with request and response bodies limited to 256 MB in total. Older bodies are removed first.</li>
+<li>You can delete sessions at any time from the History tab (Lịch sử). Uninstalling Network Debugger or clearing its storage deletes all data.</li>
+<li>Android cloud backup is turned off for Network Debugger, so captured data is not copied to your Google backup.</li>
+</ul>
+<p>Your settings, such as saved filters and the hosts that Network Debugger should not decrypt, are also stored only on your device.</p>
+<h2>3. Sharing that you start</h2>
+<p>Captured data leaves your device only when you export it (as PCAP, PCAPNG, CSV, HAR, a cURL command, code or a bug report bundle) and choose where to send it with the Android share menu, or when you turn on View on a computer (below). We do not receive these files. Exports can contain the sensitive data described in section 1, so share them only with people you trust.</p>
+<p>A bug report bundle is a ZIP file that you create to attach to a bug report. Besides the captured data you choose to include, it lists your device model, Android version, screen size, language, time zone and network type (Wi-Fi or mobile), and it can include screenshots and screen recordings that you pick from your gallery with the Android photo picker. Network Debugger reads only the items you pick, and only to put them in the bundle.</p>
+<p>With ADB control (for automated tests), commands that you send from a computer with adb can export captured data to Network Debugger's own folder on the phone's shared storage (Android/data), so that you can copy it to the computer. Only adb and the system can send these commands.</p>
+<p>With View on a computer (off by default), Network Debugger runs a small web server on your phone while you keep it turned on, so that a browser on your local network (the same Wi-Fi, the phone's hotspot or USB tethering, or a computer connected with a USB cable through adb) can show the data Network Debugger captures. A device can see it only with the full address, which includes a random key, and Network Debugger accepts only devices on your local network. The connection is not encrypted, so turn it on only on networks you trust and turn it off when you are done. The data goes straight from your phone to that browser; we do not receive it.</p>
+<p>Some testing tools also send requests, only when you use them: replaying a request sends it again, with its headers and body, to the server in its URL (which you can edit first); a Map Remote rule sends the requests of the app you test to the server you enter; and a script rule that you write can change the server those requests go to. These requests go only to the servers you choose, and we do not receive them. Scripts run on your device in a JavaScript interpreter that cannot read your files or open network connections of its own.</p>
+<p>To show the country and network of IP addresses, Network Debugger downloads the free DB-IP Lite databases from download.db-ip.com, only when you tap Download (or Update). DB-IP receives what any download sends: your IP address, the time and the file requested. No captured data is sent; addresses are looked up on your device. The data is IP Geolocation by DB-IP (db-ip.com), licensed under CC BY 4.0. You can delete it at any time.</p>
+<h2>4. Ads in the free version</h2>
+<p>The free version shows ads from Google AdMob: a banner at the bottom of the main screen, an occasional full-screen ad after you stop a capture or share an export (at most once every 10 minutes), and an optional rewarded ad that unlocks a Pro feature for 30 minutes.</p>
+<p>Ads are not based on the traffic that Network Debugger captures, and Network Debugger does not give captured data to the ads software. Network Debugger's own connections, including ad requests, are excluded from its VPN.</p>
+<p>Google's ads software (Google Mobile Ads SDK) collects and shares with Google, for advertising, analytics and fraud prevention:</p>
+<ul>
+<li>IP address, which can be used to estimate your approximate location</li>
+<li>Interactions with the app and ads, such as app launches, taps and video views</li>
+<li>Diagnostic information, such as app and SDK performance and crash data</li>
+<li>Device identifiers: the Android advertising ID and the app set ID</li>
+</ul>
+<p>This data is encrypted in transit. Learn how Google uses it: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>.</p>
+<p>Where the law requires it, for example in the European Economic Area, the United Kingdom and Switzerland, Network Debugger asks for your consent with Google's consent form before ads are personalized. In those regions you can change that choice from the Settings tab › Privacy › Ad options (Cài đặt › Quyền riêng tư › Tuỳ chọn quảng cáo). You can reset or delete your advertising ID in Android settings.</p>
+<p>When Network Debugger Pro is active, ads are not shown, and the ads software is not started when the app opens.</p>
+<h2>5. Purchases</h2>
+<p>Subscriptions and the lifetime purchase are processed by Google Play under the <a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. We do not receive your payment details. Network Debugger checks your purchases with Google Play on your device to unlock Pro features.</p>
+<h2>6. Children</h2>
+<p>Network Debugger is a tool for software developers and testers. It is not directed to children, and we do not knowingly collect data from children.</p>
+<h2>7. Security</h2>
+<p>Captured data and the CA private key are kept in storage that only Network Debugger can access. Connections made by the ads and billing software are encrypted with TLS. Anyone who can unlock your phone and open Network Debugger can see the captured data, so keep your device locked.</p>
+<h2>8. Changes to this policy</h2>
+<p>We will update this page when Network Debugger changes what data it reads or which third-party services it uses, and change the effective date above. If a change affects what Network Debugger reads during a capture, the app will ask for your consent again.</p>
+<h2>9. Contact</h2>
+<p>Questions or requests about privacy: <a href="mailto:vanvu.cap@gmail.com">vanvu.cap@gmail.com</a></p>
+<hr /></section><hr>
+<section id="vi" lang="vi"><h1>Chính sách quyền riêng tư</h1>
+<p>Ngày hiệu lực: 16/12/2026</p>
+<p>Chính sách này giải thích app Android Network Debugger ("Network Debugger") đọc dữ liệu gì, lưu ở đâu và ai nhận được. Network Debugger do Game cũ mà hay ("chúng tôi") phát triển.</p>
+<h2>Tóm tắt</h2>
+<ul>
+<li>Network Debugger chỉ đọc lưu lượng mạng trên điện thoại của bạn để hiện cho bạn xem. Dữ liệu bắt được nằm trên điện thoại, không bao giờ gửi cho chúng tôi hay ai khác, trừ khi bạn tự xuất và chia sẻ.</li>
+<li>Chúng tôi không có máy chủ, không có tài khoản người dùng, và Network Debugger không có công cụ thống kê hay báo lỗi nào.</li>
+<li>Bản Free có quảng cáo của Google AdMob; phần mềm quảng cáo của Google thu một số dữ liệu thiết bị, nêu ở dưới. Network Debugger Pro không có quảng cáo.</li>
+<li>Việc mua do Google Play xử lý.</li>
+</ul>
+<h2>1. Dữ liệu Network Debugger đọc trên điện thoại</h2>
+<p>Khi bạn bắt đầu bắt, Network Debugger tạo một VPN cục bộ trên điện thoại bằng VpnService của Android. Lưu lượng mạng của app bạn chọn (hoặc của mọi app, nếu bạn chọn vậy) đi qua Network Debugger ngay trên máy, để Network Debugger hiện cho bạn với từng kết nối: app, tên miền, địa chỉ IP, cổng, truy vấn DNS, thời gian và dung lượng. Không có máy chủ VPN. Kết nối đi thẳng tới đích và địa chỉ IP của bạn không đổi.</p>
+<p>Nếu bạn bật Giải mã HTTPS, Network Debugger đọc thêm URL, header và nội dung của request và response của app bạn chọn. Phần này có thể chứa cookie, token đăng nhập và thông tin cá nhân mà app gửi hoặc nhận. Để giải mã, Network Debugger tạo một CA ngay trên điện thoại. Khoá riêng của CA nằm trong bộ nhớ riêng của app, được mã hoá bằng khoá của Android Keystore, và không bao giờ rời máy. Bạn tự cài và gỡ CA trong Cài đặt Android. Trên máy đã root hoặc emulator, bạn có thể nhờ Network Debugger thêm CA vào CA hệ thống tới lần khởi động lại: Network Debugger chỉ làm khi bạn bấm Cài và xác nhận, và khởi động lại máy là gỡ.</p>
+<p>Trước lần bắt đầu tiên, Network Debugger cho biết sẽ đọc những gì và chỉ bật khi bạn bấm đồng ý. Bạn xem lại hoặc rút lại đồng ý bất cứ lúc nào ở tab Cài đặt › Quyền riêng tư.</p>
+<h2>2. Lưu trữ và thời gian giữ</h2>
+<p>Dữ liệu bắt được chỉ lưu trong bộ nhớ riêng của Network Debugger trên điện thoại:</p>
+<ul>
+<li>Bản Free giữ 3 phiên bắt gần nhất trong 24 giờ qua.</li>
+<li>Network Debugger Pro giữ mọi phiên, phần nội dung request và response tối đa 256 MB tổng cộng; nội dung cũ nhất bị xoá trước.</li>
+<li>Bạn xoá phiên bất cứ lúc nào ở tab Lịch sử. Gỡ Network Debugger hoặc xoá dữ liệu app sẽ xoá toàn bộ.</li>
+<li>Network Debugger tắt sao lưu đám mây của Android, nên dữ liệu bắt được không bị chép vào bản sao lưu Google của bạn.</li>
+</ul>
+<p>Cài đặt của bạn, như bộ lọc đã lưu và các host Network Debugger không giải mã, cũng chỉ lưu trên điện thoại.</p>
+<h2>3. Chia sẻ do bạn chủ động</h2>
+<p>Dữ liệu bắt được chỉ rời điện thoại khi bạn xuất (PCAP, PCAPNG, CSV, HAR, lệnh cURL, code hoặc gói báo lỗi) và tự chọn nơi gửi trong menu chia sẻ của Android, hoặc khi bạn bật Xem trên máy tính (bên dưới). Chúng tôi không nhận các file này. File xuất có thể chứa dữ liệu nhạy cảm nêu ở mục 1, nên chỉ chia sẻ với người bạn tin tưởng.</p>
+<p>Gói báo lỗi là file ZIP bạn tạo để đính kèm vào báo cáo lỗi. Ngoài dữ liệu bắt được mà bạn chọn đưa vào, gói ghi model máy, phiên bản Android, kích thước màn hình, ngôn ngữ, múi giờ và loại mạng (Wi-Fi hay di động), và có thể kèm ảnh chụp, video màn hình bạn chọn từ thư viện bằng trình chọn ảnh của Android. Network Debugger chỉ đọc những mục bạn chọn, và chỉ để đưa vào gói.</p>
+<p>Với tính năng điều khiển qua ADB (cho test tự động), lệnh bạn gửi từ máy tính bằng adb có thể xuất dữ liệu bắt được vào thư mục riêng của Network Debugger trong bộ nhớ chung của điện thoại (Android/data) để bạn chép về máy tính. Chỉ adb và hệ thống gửi được các lệnh này.</p>
+<p>Với tính năng Xem trên máy tính (tắt mặc định), trong lúc bạn bật, Network Debugger chạy một máy chủ web nhỏ trên điện thoại để trình duyệt trong mạng nội bộ của bạn (cùng Wi-Fi, điểm phát sóng hay USB tethering của điện thoại, hoặc máy tính nối cáp USB qua adb) xem được dữ liệu Network Debugger bắt. Chỉ máy có đủ địa chỉ, gồm một khoá ngẫu nhiên, mới xem được, và Network Debugger chỉ nhận máy trong mạng nội bộ. Kết nối không được mã hoá, nên chỉ bật ở mạng bạn tin cậy và tắt khi xong. Dữ liệu đi thẳng từ điện thoại tới trình duyệt đó; chúng tôi không nhận.</p>
+<p>Một số công cụ test cũng gửi request, chỉ khi bạn dùng: gửi lại một request sẽ gửi nó lần nữa, kèm header và nội dung, tới server trong URL của nó (bạn có thể sửa trước); rule Map Remote gửi request của app bạn test tới server bạn nhập; và rule script do bạn viết có thể đổi server nhận các request đó. Các request này chỉ tới server bạn chọn, chúng tôi không nhận. Script chạy ngay trên điện thoại trong một trình thông dịch JavaScript không đọc được file của bạn và không tự mở kết nối mạng.</p>
+<p>Để hiện quốc gia và nhà mạng của địa chỉ IP, Network Debugger tải cơ sở dữ liệu miễn phí DB-IP Lite từ download.db-ip.com, chỉ khi bạn bấm Tải về (hoặc Cập nhật). DB-IP nhận những gì mọi lượt tải đều gửi: địa chỉ IP của bạn, thời điểm và file được tải. Không có dữ liệu bắt được nào được gửi đi; địa chỉ được tra ngay trên điện thoại. Dữ liệu là IP Geolocation by DB-IP (db-ip.com), theo giấy phép CC BY 4.0. Bạn xoá được dữ liệu này bất cứ lúc nào.</p>
+<h2>4. Quảng cáo trong bản Free</h2>
+<p>Bản Free hiện quảng cáo của Google AdMob: một banner ở cuối màn hình chính, thỉnh thoảng một quảng cáo toàn màn hình sau khi bạn dừng bắt hoặc chia sẻ file xuất (tối đa 1 lần mỗi 10 phút), và quảng cáo có thưởng do bạn tự chọn xem để mở một tính năng Pro trong 30 phút.</p>
+<p>Quảng cáo không dựa trên lưu lượng Network Debugger bắt được, và Network Debugger không đưa dữ liệu bắt được cho phần mềm quảng cáo. Kết nối của chính Network Debugger, gồm cả request quảng cáo, không đi qua VPN của Network Debugger.</p>
+<p>Phần mềm quảng cáo của Google (Google Mobile Ads SDK) thu thập và chia sẻ với Google, cho mục đích quảng cáo, thống kê và chống gian lận:</p>
+<ul>
+<li>Địa chỉ IP, có thể dùng để ước tính vị trí gần đúng</li>
+<li>Tương tác với app và quảng cáo, như mở app, chạm, xem video</li>
+<li>Thông tin chẩn đoán, như hiệu năng của app và SDK, dữ liệu sự cố</li>
+<li>Mã thiết bị: mã quảng cáo Android (advertising ID) và app set ID</li>
+</ul>
+<p>Dữ liệu này được mã hoá khi truyền. Xem Google dùng dữ liệu thế nào: <a href="https://policies.google.com/technologies/partner-sites?hl=vi">Cách Google sử dụng thông tin từ các trang web hoặc ứng dụng sử dụng dịch vụ của Google</a>.</p>
+<p>Ở nơi luật yêu cầu, ví dụ Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thuỵ Sĩ, Network Debugger hỏi bạn bằng form đồng ý của Google trước khi cá nhân hoá quảng cáo. Ở các nơi đó, bạn đổi lựa chọn ở tab Cài đặt › Quyền riêng tư › Tuỳ chọn quảng cáo. Bạn có thể đặt lại hoặc xoá mã quảng cáo trong Cài đặt Android.</p>
+<p>Khi Network Debugger Pro đang bật, quảng cáo không hiện, và phần mềm quảng cáo không được khởi động khi mở app.</p>
+<h2>5. Mua hàng</h2>
+<p>Thuê bao và gói trọn đời do Google Play xử lý theo <a href="https://play.google.com/about/play-terms/">Điều khoản dịch vụ của Google Play</a> và <a href="https://policies.google.com/privacy?hl=vi">Chính sách quyền riêng tư của Google</a>. Chúng tôi không nhận thông tin thanh toán của bạn. Network Debugger kiểm tra giao dịch với Google Play ngay trên điện thoại để mở tính năng Pro.</p>
+<h2>6. Trẻ em</h2>
+<p>Network Debugger là công cụ cho lập trình viên và tester. App không hướng tới trẻ em, và chúng tôi không cố ý thu dữ liệu của trẻ em.</p>
+<h2>7. Bảo mật</h2>
+<p>Dữ liệu bắt được và khoá riêng của CA nằm trong vùng lưu trữ chỉ Network Debugger truy cập được. Kết nối của phần mềm quảng cáo và thanh toán được mã hoá bằng TLS. Ai mở khoá được điện thoại và mở Network Debugger đều xem được dữ liệu đã bắt, nên hãy khoá màn hình điện thoại.</p>
+<h2>8. Thay đổi chính sách</h2>
+<p>Chúng tôi sẽ cập nhật trang này và ngày hiệu lực ở trên khi Network Debugger thay đổi dữ liệu đọc hoặc dịch vụ bên thứ ba sử dụng. Nếu thay đổi ảnh hưởng tới những gì Network Debugger đọc khi bắt, app sẽ hỏi lại sự đồng ý của bạn.</p>
+<h2>9. Liên hệ</h2>
+<p>Câu hỏi hoặc yêu cầu về quyền riêng tư: <a href="mailto:vanvu.cap@gmail.com">vanvu.cap@gmail.com</a></p></section></body></html>
